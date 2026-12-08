@@ -7,6 +7,10 @@
 
 Incident response kit: severity model, roles, communication templates, timeline, and blameless postmortem template.
 
+## 2027 update
+
+AI copilots and agents now work inside the incident channel, drafting timelines, summarizing logs, and assembling context packs. The update doc sets the safe pattern: agents stay read-only, humans approve and execute every remediation, and all AI activity is logged and labeled for the postmortem. It also updates severity for AI service degradation and on-call triage briefs. See [docs/2027-update.md](docs/2027-update.md).
+
 ## Templates
 
 | File | Use |
